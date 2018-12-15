@@ -12,4 +12,4 @@ other settings are:
 * **harbour.extraOptions** to add other options to harbour.exe, for example -DYOURDEFINE 
 
 ## How it works
-he extension works running harbour.exe the the options: -s (syntax check only), -m (compile module only) and -n0 (no implicit starting procedure).
+The extension works running harbour.exe the the options: -s (syntax check only), -m (compile module only) and -n0 (no implicit starting procedure).
