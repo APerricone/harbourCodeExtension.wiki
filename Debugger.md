@@ -1,4 +1,4 @@
-The debugger is rewritten from scratch, It was made to include some [features](#Feature-list) unavailable on standard debugger.
+The debugger is rewritten from scratch, It was made to include some [features](#features-list) unavailable on standard debugger.
 From the version 0.7.7 xHarbour is supported too.
 
 ## How use it ##
