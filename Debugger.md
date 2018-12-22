@@ -72,6 +72,7 @@ In bold feature unsupported by standard debugger.
 | Watch Private | Done    | Partial<sup id="a1">[1](#f1)</sup>|
 | Watch statistics | Done    | Partial<sup id="a2">[2](#f2)</sup> |
 | Watch global  |    |  |
+| [**Copy expression**](#copy-expression)  |  Done  | Done |
 | Object support | Done | Partial<sup id="a3">[3](#f3)</sup> |
 | Hash support | Done | Done |
 | Breakpoints  | Done    | Done     |
@@ -85,3 +86,12 @@ In bold feature unsupported by standard debugger.
 <sup id="f2">2</sup>File level statistics are not supported, It will be fixed. [↩](#a2)
 
 <sup id="f3">3</sup>It does not support hidden and protected, It will be fixed. [↩](#a2)
+
+### copy expression ###
+From the 0.7.8 version it is possibile on watch use the commands copy expression and add to watch:
+
+![debug context menu](https://github.com/APerricone/harbourCodeExtension/raw/master/images/copyExpression.png)
+
+that allow to obtain a piece of code that point to this value:
+
+![result](https://github.com/APerricone/harbourCodeExtension/raw/master/images/copyExpression2.png)
